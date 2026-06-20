@@ -1,0 +1,9 @@
+.android-sdk/
+.jdk/
+manual-build/
+.gradle/
+build/
+*.apk
+*.idsig
+*.zip
+local.properties

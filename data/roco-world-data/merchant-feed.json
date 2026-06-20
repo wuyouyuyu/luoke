@@ -1,0 +1,15 @@
+{
+  "version": "1.0.0",
+  "updatedAt": "2026-06-20T00:00:00+0800",
+  "sourceName": "Community-maintained verified data",
+  "sourceUrl": "https://github.com",
+  "current": {
+    "id": "no-current-verified",
+    "status": "no_current",
+    "name": "\u6682\u65e0\u5df2\u6838\u9a8c\u8f6e\u6b21",
+    "verifiedAt": "2026-06-20T00:00:00+0800",
+    "sourceUrl": "https://github.com",
+    "note": "\u5728\u8f6e\u6b21\u4fe1\u606f\u5177\u6709\u53ef\u8ffd\u6eaf\u6765\u6e90\u4e4b\u524d\uff0c\u8bf7\u4fdd\u6301\u8be5\u72b6\u6001\u3002"
+  },
+  "history": []
+}
